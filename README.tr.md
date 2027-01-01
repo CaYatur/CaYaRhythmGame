@@ -17,6 +17,8 @@ Herhangi bir ses dosyasını vokal, lead, bas, davul ya da tam grup için çalı
 
 [English](README.md) · **Türkçe**
 
+Daha fazlasını mı istiyorsun? **[Encore](https://github.com/CaYatur/CaYaGame-Encore)**, özgün şarkıları, şarkı söyleyen karakterleri, nota düzenleyicisi ve çevrimiçi grup modu olan daha gelişmiş ritim oyunumuz.
+
 </div>
 
 ---

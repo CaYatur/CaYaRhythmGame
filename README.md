@@ -17,6 +17,8 @@ A browser rhythm game that turns any audio file into playable note charts for vo
 
 **English** · [Türkçe](README.tr.md)
 
+Want more? **[Encore](https://github.com/CaYatur/CaYaGame-Encore)** is our more advanced rhythm game, with original songs, singing characters, a note editor and online band play.
+
 </div>
 
 ---
